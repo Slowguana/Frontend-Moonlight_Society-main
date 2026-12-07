@@ -15,8 +15,8 @@ export default function EventsDashboard({ userId, type}:DashboardEventsProps) {
   if (isLoading) return <p>Loading...</p>;
   if (isError) return <p>Error loading events</p>;
   return (
-    <div>
-  <p className="text-center">
+    <div className="pt-24">
+  <p className="mb-4 text-center text-xl font-semibold text-sky-300">
     {type === "upcoming"
       ? "Evenimentele tale viitoare"
       : "Evenimentele tale trecute"}

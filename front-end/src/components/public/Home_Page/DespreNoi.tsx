@@ -13,8 +13,8 @@ export default function DespreNoi({  }: DespreNoiProps) {
     if (isError) return <p>Error loading Despre Noi</p>;
     if (!data) return <p>Despre Noi nu Exista</p>;
     return (
-        <div>
-  <p className="max-w-3xl leading-relaxed text-gray-700">{data.text}</p>
+       <div>
+  <p className="max-w-3xl leading-relaxed text-indigo-100/80">{data.text}</p>
 </div>
     );
 }

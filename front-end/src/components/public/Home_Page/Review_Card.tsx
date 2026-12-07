@@ -19,10 +19,10 @@ export default function ReviewCards({ number_reviews }: ReviewCards) {
   {data?.map((review, index) => (
     <div
       key={index}
-      className="rounded-lg border bg-white p-4 shadow transition-shadow duration-200 hover:shadow-lg"
+      className="rounded-xl border border-white/10 bg-white/5 p-5 shadow-md shadow-indigo-500/10 backdrop-blur-sm transition duration-200 hover:-translate-y-1 hover:border-indigo-400/40 hover:shadow-lg hover:shadow-indigo-500/30"
     >
-      <h3 className="mb-2 text-lg font-bold">{review.title}</h3>
-      <p className="text-gray-700">{review.body}</p>
+      <h3 className="mb-2 text-lg font-bold text-sky-300">{review.title}</h3>
+      <p className="text-indigo-100/80">{review.body}</p>
     </div>
   ))}
 </div>
